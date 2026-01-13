@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+
+source lab2_env
+ssh -i $sshkey -T $username@$host << EOF
+sudo apt update 
+sudo apt install -y nginx 
+sudo systemctl enable --now nginx
+EOF
+

@@ -1,0 +1,4 @@
+
+export sshkey="/home/brandon/.ssh/wkone"
+export username="admin"
+export host="100.25.214.34"
